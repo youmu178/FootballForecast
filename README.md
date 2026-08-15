@@ -1,3 +1,5 @@
+
+
 # LotteryForecast
 Football Game Forecast
 
@@ -24,6 +26,8 @@ Football Game Forecast
 <img src="https://raw.githubusercontent.com/youmu178/Pic/master/football_forecast3.png" width=480 />
 
 <img src="https://raw.githubusercontent.com/youmu178/Pic/master/football_forecast4.png" width=480 />
+
+Note: Configure the API endpoint in `app/src/main/java/com/youmu/lotterydrawresult/common/WebDefine.java` before running the app.
 
 License
 =======
